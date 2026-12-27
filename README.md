@@ -1,12 +1,12 @@
 # Product landing page — Aseer
 
-A one-page storefront for a fictional Cairo cold-press juice brand: hero, three feature blocks, a short brand clip and three price cards.
+A one-page storefront for a fictional Cairo cold-press juice brand: hero, three feature blocks and three price cards.
 
 Live: https://menna-allah-dev.github.io/product-landing-page/
 
 ## Where it comes from
 
-The page started as the freeCodeCamp Responsive Web Design "Product Landing Page" project, completed on 22 January 2024. The page structure is the original work: a fixed header with logo and nav, an email capture form, a feature section, a video and a three-card price table.
+The page started as the freeCodeCamp Responsive Web Design "Product Landing Page" project, completed on 22 January 2024. The page structure is the original work: a fixed header with logo and nav, an email capture form, a feature section and a three-card price table.
 
 Everything else was rewritten. The original was freeCodeCamp's "Original Trombones" sample selling brass instruments, with their copy, their logo and their images. This version is an invented juice brand, with original copy and original artwork.
 
@@ -16,7 +16,7 @@ Aseer does not exist. The footer says so on the page, the email form says nothin
 
 ## Photography and video
 
-All photography and the clip come from Pexels under the Pexels licence except the sugarcane glass, which is from Pixabay under the Pixabay Content License. Both licences allow commercial use with no payment and no attribution required; the page credits the photographers anyway. Every file is downloaded into the repo; nothing is hotlinked.
+All photography comes from Pexels under the Pexels licence except the sugarcane glass, which is from Pixabay under the Pixabay Content License. Both licences allow commercial use with no payment and no attribution required; the page credits the photographers anyway. Every file is downloaded into the repo; nothing is hotlinked.
 
 | File | Source | Photographer | Licence |
 | --- | --- | --- | --- |
@@ -24,13 +24,12 @@ All photography and the clip come from Pexels under the Pexels licence except th
 | `img/karkadeh.jpg` | https://www.pexels.com/photo/36630822/ | Mohamed Olwy | Pexels licence |
 | `img/tamarind.jpg` | https://www.pexels.com/photo/34467107/ | Abner Velázquez | Pexels licence |
 | `img/aseb.jpg` | https://pixabay.com/photos/sugar-cane-juice-8610204/ | BMVBenie | Pixabay Content License |
-| `img/aseer-clip.mp4` | https://www.pexels.com/video/40974914/ | Müberra | Pexels License |
 
 The Aseb card is the one photograph not from Pexels. There is no sugarcane juice photograph on Pexels that was honestly sugarcane, so the search went wider: this one is on Pixabay, under the Pixabay Content License (free for commercial use, attribution not required, credited on the page anyway). It shows real pressed sugarcane juice, pale and cloudy, with cut cane beside the glass. It is a bright studio shot, so it sits lighter than the other two cards; it was left ungraded rather than filtered into a look it was not shot in.
 
 The hero still is used as it was shot: the full frame, uncropped and ungraded, resized to 1200x1800 for the web. The two Pexels card stills are cropped to the card shape and resized only, with no grade, and the sugarcane photograph is treated the same way.
 
-The clip is a hand press squeezing an orange. The original was 1080x1920 with a shop sign reading across the top of the frame; the sign is cropped out, the clip is trimmed to six seconds from the moment the press comes down, and it is re-encoded at 810x1140 so the page stays light on a phone. It is not graded: it stays bright and clean, and the block is portrait to fit it rather than cropping it into a landscape hole. The poster frame is taken from the clip.
+The clip that used to sit beside the three steps has been removed at the brand owner's request, along with its poster frame; the How it works section is now the three steps on their own.
 
 The wordmark in `img/logo.svg` was drawn for this project.
 

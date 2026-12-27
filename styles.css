@@ -337,52 +337,44 @@ h2 {
 
 /* ---- how it works ---- */
 
-.how-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
-  gap: clamp(24px, 4vw, 52px);
-  align-items: center;
-  max-width: 880px;
-  margin: 0 auto;
-}
-
-.clip {
-  margin: 0;
-}
-
-.clip-note {
-  margin: 10px 0 0;
-  font-size: 0.76rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--muted);
+#howitworks .lede {
+  margin-bottom: clamp(28px, 4vw, 40px);
   text-align: center;
 }
 
-#video {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 27 / 38;
-  object-fit: cover;
-  border-radius: 10px;
-  border: 1px solid var(--line);
-  background-color: #000000;
-}
-
 .steps {
-  margin: 0;
-  padding-left: 1.2em;
-  color: var(--muted);
+  counter-reset: step;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
 }
 
 .steps li {
-  margin-bottom: 14px;
+  counter-increment: step;
+  position: relative;
+  margin: 0;
+  padding: clamp(18px, 2.4vw, 26px) 0 clamp(18px, 2.4vw, 26px) clamp(56px, 8vw, 84px);
+  border-top: 1px solid var(--line);
+  font-size: clamp(1rem, 1.4vw, 1.08rem);
+  line-height: 1.6;
 }
 
-.steps li::marker {
-  color: var(--berry);
+.steps li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: clamp(14px, 2vw, 22px);
+  width: clamp(38px, 5vw, 56px);
+  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
   font-weight: 700;
+  line-height: 1;
+  color: var(--berry);
+  font-variant-numeric: tabular-nums;
 }
 
 /* ---- pricing ---- */
@@ -523,15 +515,6 @@ input:focus-visible {
 }
 
 @media (max-width: 760px) {
-  .how-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .clip {
-    max-width: 300px;
-    margin: 0 auto;
-  }
-
   #header {
     gap: 8px 16px;
   }
