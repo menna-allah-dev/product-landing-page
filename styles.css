@@ -87,6 +87,123 @@ body {
   text-underline-offset: 4px;
 }
 
+/* ---- basket ---- */
+
+.box-toggle {
+  padding: 8px 16px;
+  border: 1px solid var(--green);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--green);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.box-toggle:hover,
+.box-toggle[aria-expanded="true"] {
+  background-color: var(--green);
+  color: #ffffff;
+}
+
+#box-count {
+  display: inline-block;
+  min-width: 1.4em;
+  padding: 0 5px;
+  margin-left: 4px;
+  border-radius: 999px;
+  background-color: var(--berry);
+  color: #ffffff;
+  font-size: 0.85em;
+  text-align: center;
+}
+
+.box-panel {
+  position: fixed;
+  top: 84px;
+  right: clamp(12px, 4vw, 32px);
+  z-index: 20;
+  width: min(360px, calc(100vw - 24px));
+  max-height: min(60vh, 480px);
+  overflow-y: auto;
+  padding: 18px 20px 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background-color: var(--paper);
+  box-shadow: 0 18px 40px rgba(35, 32, 26, 0.18);
+}
+
+.box-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.box-head h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  text-align: left;
+}
+
+.box-close {
+  padding: 4px 8px;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+#box-empty {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+#box-items {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+#box-items li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+
+.remove {
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background-color: transparent;
+  color: var(--berry);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.remove:hover {
+  border-color: var(--berry);
+}
+
+.box-total {
+  margin: 14px 0 0;
+  font-weight: 700;
+}
+
+.box-note {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
 /* ---- hero ---- */
 
 #input {
@@ -156,6 +273,14 @@ body {
   max-width: 60ch;
   color: var(--muted);
   font-size: 0.9rem;
+}
+
+.note.sent {
+  padding: 12px 14px;
+  border-left: 4px solid var(--green);
+  border-radius: 6px;
+  background-color: #eef3e6;
+  color: var(--ink);
 }
 
 /* ---- features ---- */
@@ -324,7 +449,8 @@ h2 {
   cursor: pointer;
 }
 
-.select:hover {
+.select:hover,
+.select.added {
   background-color: var(--green);
   color: #ffffff;
 }

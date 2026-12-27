@@ -19,7 +19,21 @@
         <li><a class="nav-link" href="#pricing">Prices</a></li>
       </ul>
     </nav>
+    <button id="box-toggle" class="box-toggle" type="button" aria-expanded="false" aria-controls="box-panel">
+      Box <span id="box-count">0</span>
+    </button>
   </header>
+
+  <aside id="box-panel" class="box-panel" aria-label="Your box" hidden>
+    <div class="box-head">
+      <h2>Your box</h2>
+      <button id="box-close" class="box-close" type="button">Close</button>
+    </div>
+    <p id="box-empty">Nothing in the box yet.</p>
+    <ul id="box-items"></ul>
+    <p id="box-total" class="box-total" hidden></p>
+    <p class="box-note">A demo storefront. Nothing is ordered, delivered or charged.</p>
+  </aside>
 
   <main id="top">
     <section id="input">
@@ -102,7 +116,7 @@
             <li>Pressed the same morning</li>
             <li>Glass bottle, 1 litre</li>
           </ul>
-          <button type="button" class="select">Add to box</button>
+          <button type="button" class="select" data-name="Karkadeh" data-price="90">Add to box</button>
         </article>
 
         <article class="price">
@@ -114,7 +128,7 @@
             <li>No added sugar</li>
             <li>Glass bottle, 1 litre</li>
           </ul>
-          <button type="button" class="select">Add to box</button>
+          <button type="button" class="select" data-name="Tamr hindi" data-price="85">Add to box</button>
         </article>
 
         <article class="price">
@@ -126,7 +140,7 @@
             <li>Best drunk the same day</li>
             <li>Glass bottle, 500 ml</li>
           </ul>
-          <button type="button" class="select">Add to box</button>
+          <button type="button" class="select" data-name="Aseb" data-price="45">Add to box</button>
         </article>
       </div>
       <p id="order-note" class="note" role="status" aria-live="polite"></p>
