@@ -28,7 +28,7 @@ All photography and the clip come from Pexels under the Pexels licence except th
 
 The Aseb card is the one photograph not from Pexels. There is no sugarcane juice photograph on Pexels that was honestly sugarcane, so the search went wider: this one is on Pixabay, under the Pixabay Content License (free for commercial use, attribution not required, credited on the page anyway). It shows real pressed sugarcane juice, pale and cloudy, with cut cane beside the glass. It is a bright studio shot, so it sits lighter than the other two cards; it was left ungraded rather than filtered into a look it was not shot in.
 
-The three Pexels stills were cropped, graded darker and warmer, and resized for the web, so they sit in the same register: deep red drinks, dark surroundings, warm light. The sugarcane photograph is cropped to the card shape and resized only, with no grade.
+The hero still is used as it was shot: the full frame, uncropped and ungraded, resized to 1200x1800 for the web. The two Pexels card stills are cropped to the card shape and resized only, with no grade, and the sugarcane photograph is treated the same way.
 
 The clip is a hand press squeezing an orange. The original was 1080x1920 with a shop sign reading across the top of the frame; the sign is cropped out, the clip is trimmed to six seconds from the moment the press comes down, and it is re-encoded at 810x1140 so the page stays light on a phone. It is not graded: it stays bright and clean, and the block is portrait to fit it rather than cropping it into a landscape hole. The poster frame is taken from the clip.
 
