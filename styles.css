@@ -511,10 +511,28 @@ input:focus-visible {
   }
 
   #header {
-    gap: 4px 16px;
+    gap: 8px 16px;
+  }
+
+  .brand {
+    order: 1;
+  }
+
+  .box-toggle {
+    order: 2;
+    margin-left: auto;
+  }
+
+  #nav-bar {
+    order: 3;
+    flex-basis: 100%;
   }
 
   #nav-bar ul {
     gap: 0 16px;
+  }
+
+  .box-panel {
+    top: 128px;
   }
 }
