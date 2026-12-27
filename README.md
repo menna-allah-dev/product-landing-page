@@ -27,7 +27,7 @@ All photography comes from Pexels under the Pexels licence except the sugarcane 
 
 The Aseb card is the one photograph not from Pexels. There is no sugarcane juice photograph on Pexels that was honestly sugarcane, so the search went wider: this one is on Pixabay, under the Pixabay Content License (free for commercial use, attribution not required, credited on the page anyway). It shows real pressed sugarcane juice, pale and cloudy, with cut cane beside the glass. It is a bright studio shot, so it sits lighter than the other two cards; it was left ungraded rather than filtered into a look it was not shot in.
 
-The hero still is used as it was shot: the full frame, uncropped and ungraded, resized to 1200x1800 for the web. The two Pexels card stills are cropped to the card shape and resized only, with no grade, and the sugarcane photograph is treated the same way.
+The hero still is used as it was shot, with no grade and no crop except the left edge: the original frame carries a lit wooden post down the far left, so 80 px are trimmed off that edge and nothing else, which leaves 1200x1895 for the web. The two Pexels card stills are cropped to the card shape and resized only, with no grade, and the sugarcane photograph is treated the same way.
 
 The clip that used to sit beside the three steps has been removed at the brand owner's request, along with its poster frame; the How it works section is now the three steps on their own.
 
