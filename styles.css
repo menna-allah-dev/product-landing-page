@@ -144,6 +144,13 @@ body {
   background-color: var(--green-dark);
 }
 
+.hero-art {
+  display: block;
+  width: min(760px, 100%);
+  height: auto;
+  margin: 32px auto 0;
+}
+
 .note {
   margin: 16px auto 0;
   max-width: 60ch;
