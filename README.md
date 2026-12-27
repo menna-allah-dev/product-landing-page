@@ -16,18 +16,21 @@ Aseer does not exist. The footer says so on the page, the email form says nothin
 
 ## Photography and video
 
-All photography and the clip come from Pexels under the Pexels licence: free for commercial use, no payment and no attribution required. The page credits the photographers anyway. Every file is downloaded into the repo; nothing is hotlinked.
+All photography and the clip come from Pexels under the Pexels licence except the sugarcane glass, which is from Pixabay under the Pixabay Content License. Both licences allow commercial use with no payment and no attribution required; the page credits the photographers anyway. Every file is downloaded into the repo; nothing is hotlinked.
 
 | File | Source | Photographer | Licence |
 | --- | --- | --- | --- |
 | `img/hero.jpg` | https://www.pexels.com/photo/39533227/ | Jahra Tasfia Reza | Pexels licence |
 | `img/karkadeh.jpg` | https://www.pexels.com/photo/36630822/ | Mohamed Olwy | Pexels licence |
 | `img/tamarind.jpg` | https://www.pexels.com/photo/34467107/ | Abner Velázquez | Pexels licence |
-| `img/aseer-clip.mp4` | https://www.pexels.com/video/hibiscus-tea-and-lemon-slice-854414/ | Pixabay | Pexels licence |
+| `img/aseb.jpg` | https://pixabay.com/photos/sugar-cane-juice-8610204/ | BMVBenie | Pixabay Content License |
+| `img/aseer-clip.mp4` | https://www.pexels.com/video/40974914/ | Müberra | Pexels License |
 
-The Aseb card has no photograph. There is no sugarcane juice photograph on Pexels in this register, and putting another green juice there under a sugarcane name would have been wrong, so the card is a dark label: product name, price, and the pale yellow-green of the drink as its only colour.
+The Aseb card is the one photograph not from Pexels. There is no sugarcane juice photograph on Pexels that was honestly sugarcane, so the search went wider: this one is on Pixabay, under the Pixabay Content License (free for commercial use, attribution not required, credited on the page anyway). It shows real pressed sugarcane juice, pale and cloudy, with cut cane beside the glass. It is a bright studio shot, so it sits lighter than the other two cards; it was left ungraded rather than filtered into a look it was not shot in.
 
-The stills were cropped, graded darker and warmer, and resized for the web, so all four images sit in the same register: deep red drinks, dark surroundings, warm light. The clip was cropped off its kitchen wall, trimmed to six seconds, graded to match, and re-encoded at 960x540 so the page stays light on a phone; the poster frame is taken from the graded clip.
+The three Pexels stills were cropped, graded darker and warmer, and resized for the web, so they sit in the same register: deep red drinks, dark surroundings, warm light. The sugarcane photograph is cropped to the card shape and resized only, with no grade.
+
+The clip is a hand press squeezing an orange. The original was 1080x1920 with a shop sign reading across the top of the frame; the sign is cropped out, the clip is trimmed to six seconds from the moment the press comes down, and it is re-encoded at 810x1140 so the page stays light on a phone. It is not graded: it stays bright and clean, and the block is portrait to fit it rather than cropping it into a landscape hole. The poster frame is taken from the clip.
 
 The wordmark in `img/logo.svg` was drawn for this project.
 

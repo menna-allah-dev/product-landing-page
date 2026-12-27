@@ -92,10 +92,13 @@
     <section id="howitworks" aria-labelledby="how-heading">
       <h2 id="how-heading">How it works</h2>
       <div class="how-grid">
-        <video id="video" controls muted playsinline preload="metadata" poster="img/clip-poster.jpg" width="640" height="360">
-          <source src="img/aseer-clip.mp4" type="video/mp4">
-          Your browser does not support the video tag. <a href="img/aseer-clip.mp4">Download the clip</a>.
-        </video>
+        <div class="clip">
+          <video id="video" controls muted autoplay loop playsinline preload="metadata" poster="img/clip-poster.jpg" width="810" height="1140" aria-label="A hand press squeezing an orange, the juice running into a glass">
+            <source src="img/aseer-clip.mp4" type="video/mp4">
+            Your browser does not support the video tag. <a href="img/aseer-clip.mp4">Download the clip</a>.
+          </video>
+          <p class="clip-note">Six seconds at the press</p>
+        </div>
         <ol class="steps">
           <li>Pick a box. Three bottles, six bottles, or a weekly standing order.</li>
           <li>We press it that morning, in the order the boxes came in.</li>
@@ -132,13 +135,7 @@
         </article>
 
         <article class="price">
-          <div class="price-art price-art--aseb" role="img" aria-label="Aseb, pressed sugarcane juice, 45 EGP for half a litre">
-            <span class="price-art__brand">Aseer &middot; Cairo</span>
-            <span class="price-art__name">Aseb</span>
-            <span class="price-art__rule" aria-hidden="true"></span>
-            <span class="price-art__note">pressed sugarcane</span>
-            <span class="price-art__meta">45 EGP &middot; 500 ml</span>
-          </div>
+          <img src="img/aseb.jpg" alt="A tall glass of cloudy pale sugarcane juice with a metal straw, cut pieces of sugarcane beside it on a wooden board" width="682" height="853" loading="lazy">
           <h3>Aseb</h3>
           <p class="amount">45 EGP <span>per half litre</span></p>
           <ul>
@@ -160,7 +157,7 @@
       <li><a href="#top">Back to top</a></li>
     </ul>
     <p>Aseer is a fictional brand, built as a portfolio project. No orders are taken and no payment is collected.</p>
-    <p class="credits">Photography from Pexels, used under the Pexels licence: the pour by Jahra Tasfia Reza, the hibiscus glass by Mohamed Olwy, the tamarind glasses by Abner Vel&aacute;zquez. The clip is by Pixabay, also from Pexels. The Aseb card is a label, not a photograph.</p>
+    <p class="credits">Photography from Pexels, used under the Pexels licence: the pour by Jahra Tasfia Reza, the hibiscus glass by Mohamed Olwy, the tamarind glasses by Abner Vel&aacute;zquez. The clip is by M&uuml;berra, also from Pexels. The sugarcane glass is by BMVBenie on Pixabay, used under the Pixabay Content License.</p>
   </footer>
 
   <script src="script.js"></script>

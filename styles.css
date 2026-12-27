@@ -339,16 +339,32 @@ h2 {
 
 .how-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
-  gap: clamp(24px, 4vw, 48px);
+  grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 52px);
   align-items: center;
-  max-width: 1000px;
+  max-width: 880px;
   margin: 0 auto;
 }
 
+.clip {
+  margin: 0;
+}
+
+.clip-note {
+  margin: 10px 0 0;
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-align: center;
+}
+
 #video {
+  display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 27 / 38;
+  object-fit: cover;
   border-radius: 10px;
   border: 1px solid var(--line);
   background-color: #000000;
@@ -404,77 +420,6 @@ h2 {
   object-fit: cover;
   border-radius: 8px;
   margin-bottom: 16px;
-}
-
-/* Aseb has no photograph: a dark label card, with the pale yellow-green of the
-   drink as the only colour. */
-.price-art {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  margin-bottom: 16px;
-  padding: 26px 20px;
-  overflow: hidden;
-  border-radius: 8px;
-  background: linear-gradient(165deg, #221f18 0%, #16130f 58%, #0c0b08 100%);
-  color: #f4f0e3;
-}
-
-.price-art--aseb::after {
-  content: "";
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  height: 46%;
-  background: radial-gradient(75% 100% at 50% 100%, rgba(205, 220, 122, 0.22) 0%, rgba(205, 220, 122, 0) 72%);
-}
-
-.price-art > * {
-  position: relative;
-  z-index: 1;
-}
-
-.price-art__brand {
-  font-size: 0.66rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: #948f7d;
-}
-
-.price-art__name {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(2.1rem, 3.4vw, 2.7rem);
-  line-height: 1;
-  letter-spacing: 0.01em;
-  color: #f7f3e7;
-}
-
-.price-art__rule {
-  width: 44px;
-  height: 2px;
-  border-radius: 2px;
-  background-color: #cddc7a;
-}
-
-.price-art__note {
-  font-size: 0.74rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: #b9c194;
-}
-
-.price-art__meta {
-  margin-top: 14px;
-  font-size: 0.74rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #d3dd8f;
 }
 
 .price h3 {
@@ -580,6 +525,11 @@ input:focus-visible {
 @media (max-width: 760px) {
   .how-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .clip {
+    max-width: 300px;
+    margin: 0 auto;
   }
 
   #header {
