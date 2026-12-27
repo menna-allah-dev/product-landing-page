@@ -14,10 +14,21 @@ Everything else was rewritten. The original was freeCodeCamp's "Original Trombon
 
 Aseer does not exist. The footer says so on the page, the email form says nothing is sent, and the "Add to box" buttons say no order was placed. Nothing on the page pretends to take money.
 
-## Artwork
+## Photography and video
 
-- Logo, bottle illustrations and the hero scene are SVG drawn for this project. No stock images, no external requests.
-- The clip in the "How it works" section is a short zoom over that artwork, encoded locally as H.264.
+All photography and the clip come from Pexels under the Pexels licence: free for commercial use, no payment and no attribution required. The page credits the photographers anyway. Every file is downloaded into the repo; nothing is hotlinked.
+
+| File | Source | Photographer | Licence |
+| --- | --- | --- | --- |
+| `img/hero.jpg` | https://www.pexels.com/photo/39798571/ | Jahra Tasfia Reza | Pexels licence |
+| `img/karkadeh.jpg` | https://www.pexels.com/photo/34534513/ | Ángel Rkaoz | Pexels licence |
+| `img/tamarind.jpg` | https://www.pexels.com/photo/34467107/ | Abner Velázquez | Pexels licence |
+| `img/aseb.jpg` | https://www.pexels.com/photo/35491363/ | İpek Bayrak | Pexels licence |
+| `img/aseer-clip.mp4` | https://www.pexels.com/video/hibiscus-tea-and-lemon-slice-854414/ | Pixabay | Pexels licence |
+
+The stills were cropped and resized for the web. The clip was trimmed to six seconds and re-encoded at 960x540 so the page stays light on a phone; the poster frame is taken from the clip.
+
+The wordmark in `img/logo.svg` was drawn for this project.
 
 ## What was fixed from the original
 

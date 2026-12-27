@@ -397,9 +397,12 @@ h2 {
 
 .price img {
   display: block;
-  width: 90px;
+  width: 100%;
+  aspect-ratio: 4 / 5;
   height: auto;
-  margin-bottom: 12px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 16px;
 }
 
 .price h3 {
@@ -486,6 +489,13 @@ footer a:hover {
 footer p {
   margin: 0 auto;
   max-width: 56ch;
+}
+
+footer .credits {
+  margin-top: 10px;
+  max-width: 62ch;
+  font-size: 0.8rem;
+  color: #6d6558;
 }
 
 a:focus-visible,
