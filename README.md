@@ -20,13 +20,14 @@ All photography and the clip come from Pexels under the Pexels licence: free for
 
 | File | Source | Photographer | Licence |
 | --- | --- | --- | --- |
-| `img/hero.jpg` | https://www.pexels.com/photo/39798571/ | Jahra Tasfia Reza | Pexels licence |
-| `img/karkadeh.jpg` | https://www.pexels.com/photo/34534513/ | Ángel Rkaoz | Pexels licence |
+| `img/hero.jpg` | https://www.pexels.com/photo/39533227/ | Jahra Tasfia Reza | Pexels licence |
+| `img/karkadeh.jpg` | https://www.pexels.com/photo/36630822/ | Mohamed Olwy | Pexels licence |
 | `img/tamarind.jpg` | https://www.pexels.com/photo/34467107/ | Abner Velázquez | Pexels licence |
-| `img/aseb.jpg` | https://www.pexels.com/photo/35491363/ | İpek Bayrak | Pexels licence |
 | `img/aseer-clip.mp4` | https://www.pexels.com/video/hibiscus-tea-and-lemon-slice-854414/ | Pixabay | Pexels licence |
 
-The stills were cropped and resized for the web. The clip was trimmed to six seconds and re-encoded at 960x540 so the page stays light on a phone; the poster frame is taken from the clip.
+The Aseb card has no photograph. There is no sugarcane juice photograph on Pexels in this register, and putting another green juice there under a sugarcane name would have been wrong, so the card is a dark label: product name, price, and the pale yellow-green of the drink as its only colour.
+
+The stills were cropped, graded darker and warmer, and resized for the web, so all four images sit in the same register: deep red drinks, dark surroundings, warm light. The clip was cropped off its kitchen wall, trimmed to six seconds, graded to match, and re-encoded at 960x540 so the page stays light on a phone; the poster frame is taken from the graded clip.
 
 The wordmark in `img/logo.svg` was drawn for this project.
 
