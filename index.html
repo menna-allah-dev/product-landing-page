@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aseer — cold-pressed juice, Cairo</title>
+  <meta name="description" content="Aseer presses hibiscus, tamarind, sugarcane and mango in Cairo and delivers cold the same morning. A demo storefront built as a portfolio project.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header id="header">
+    <a class="brand" href="#top">
+      <img id="header-img" src="img/logo.svg" alt="Aseer" width="150" height="40">
+    </a>
+    <nav id="nav-bar" aria-label="Main">
+      <ul>
+        <li><a class="nav-link" href="#features">What we do</a></li>
+        <li><a class="nav-link" href="#howitworks">How it works</a></li>
+        <li><a class="nav-link" href="#pricing">Prices</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section id="input">
+      <h1>Cold-pressed in Cairo, bottled the same morning</h1>
+      <p class="lede">Hibiscus, tamarind, sugarcane and mango, pressed in Maadi and delivered cold across Cairo and Giza before noon.</p>
+
+      <form id="form">
+        <label class="visually-hidden" for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <input id="submit" type="submit" value="Get the price list">
+      </form>
+      <p id="form-note" class="note" role="status" aria-live="polite">A demo storefront: nothing is sent, stored or charged.</p>
+    </section>
+
+    <section id="features" aria-labelledby="features-heading">
+      <h2 id="features-heading">What we do</h2>
+      <div class="feature-grid">
+        <div class="feature">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3s6 6.4 6 10.5a6 6 0 0 1-12 0C6 9.4 12 3 12 3z"></path>
+            </svg>
+          </span>
+          <h3>Pressed, never heated</h3>
+          <p>Pasteurising cooks the fruit and flattens the taste. We press cold, bottle the same hour, and keep the whole batch refrigerated from then on.</p>
+        </div>
+
+        <div class="feature">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 7h11v9H3z"></path>
+              <path d="M14 10h4l3 3v3h-7z"></path>
+              <circle cx="7" cy="18" r="1.6"></circle>
+              <circle cx="17.5" cy="18" r="1.6"></circle>
+            </svg>
+          </span>
+          <h3>Delivered cold, the same day</h3>
+          <p>Orders placed before 10am go out in insulated boxes and reach Cairo and Giza addresses before noon. After that, the next morning.</p>
+        </div>
+
+        <div class="feature">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 4h10v5l-2 2v9H9v-9L7 9z"></path>
+              <path d="M9 9h6"></path>
+            </svg>
+          </span>
+          <h3>The bottles come back</h3>
+          <p>Every bottle is glass and returnable. Hand the empty one to the driver and the next order costs five pounds less.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="howitworks" aria-labelledby="how-heading">
+      <h2 id="how-heading">How it works</h2>
+      <div class="how-grid">
+        <video id="video" controls muted playsinline preload="metadata" poster="img/clip-poster.jpg" width="640" height="360">
+          <source src="img/aseer-clip.mp4" type="video/mp4">
+          Your browser does not support the video tag. <a href="img/aseer-clip.mp4">Download the clip</a>.
+        </video>
+        <ol class="steps">
+          <li>Pick a box. Three bottles, six bottles, or a weekly standing order.</li>
+          <li>We press it that morning, in the order the boxes came in.</li>
+          <li>It arrives cold before noon, with the pressing time written on the label.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="pricing" aria-labelledby="pricing-heading">
+      <h2 id="pricing-heading">Prices</h2>
+      <div class="price-grid">
+        <article class="price">
+          <img src="img/bottle-karkadeh.svg" alt="A bottle of Aseer hibiscus juice" width="90" height="220" loading="lazy">
+          <h3>Karkadeh</h3>
+          <p class="amount">90 EGP <span>per litre</span></p>
+          <ul>
+            <li>Hibiscus, lightly sweetened</li>
+            <li>Pressed the same morning</li>
+            <li>Glass bottle, 1 litre</li>
+          </ul>
+          <button type="button" class="select">Add to box</button>
+        </article>
+
+        <article class="price">
+          <img src="img/bottle-tamarind.svg" alt="A bottle of Aseer tamarind juice" width="90" height="220" loading="lazy">
+          <h3>Tamr hindi</h3>
+          <p class="amount">85 EGP <span>per litre</span></p>
+          <ul>
+            <li>Tamarind, a little tart</li>
+            <li>No added sugar</li>
+            <li>Glass bottle, 1 litre</li>
+          </ul>
+          <button type="button" class="select">Add to box</button>
+        </article>
+
+        <article class="price">
+          <img src="img/bottle-sugarcane.svg" alt="A bottle of Aseer sugarcane juice" width="90" height="220" loading="lazy">
+          <h3>Aseb</h3>
+          <p class="amount">45 EGP <span>per half litre</span></p>
+          <ul>
+            <li>Sugarcane, pressed to order</li>
+            <li>Best drunk the same day</li>
+            <li>Glass bottle, 500 ml</li>
+          </ul>
+          <button type="button" class="select">Add to box</button>
+        </article>
+      </div>
+      <p id="order-note" class="note" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <ul>
+      <li><a href="#features">What we do</a></li>
+      <li><a href="#pricing">Prices</a></li>
+      <li><a href="#top">Back to top</a></li>
+    </ul>
+    <p>Aseer is a fictional brand, built as a portfolio project. No orders are taken and no payment is collected.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
